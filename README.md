@@ -1,30 +1,65 @@
-# Hey, I'm Mus 👋
+<div align="center">
 
-My name is **Achmad Reza Subkhan**, but you can call me **Jimi** or **Mus**.
+<sub>VOL. 2026 · No. 226 · Indonesia · github.com/mouslycode</sub>
 
-I'm currently learning and building around **Backend Development & DevOps**.
-I enjoy exploring how things work behind the scenes, breaking things, fixing them, and learning along the way.
+# The Achmad Reza Subkhan Times
 
-### What I'm into
+<sub><b>PRODUCT-MINDED DEVELOPER</b> · ALL THE CODE THAT'S FIT TO SHIP</sub>
 
-* ⚙️ Amazon Web Service
-* 🛠️ Backend development
-* ⚙️ DevOps & infrastructure
-* 🐧 CLI & Linux
-* 🔍 Exploring how things work under the hood
-
-### Tech
-
-`Go` `Laravel` `PHP` `MySQL` `Docker` `Git`
-
-### Currently
-
-> Learning, building, breaking, fixing, repeating.
-
-### Find me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/achmadrezasubkhan/)
+</div>
 
 ---
 
-*The more I look at it, the more I like it.*
+**48** public repositories, **0** stars, **226** contributions in the last year, a longest streak of **11** days and **9** followers.
+
+<table>
+<tr>
+<td width="44%" valign="top">
+
+### Top stories
+
+<b><a href="https://github.com/MouslyCode/message-broker">message-broker</a></b> · ★ 0<br/><sub>Implementing rabbit mq</sub><br/><br/>
+<a href="https://github.com/MouslyCode/mrt-jakarta-api">mrt-jakarta-api</a> · ★ 0<br/><sub>mrt-schedules</sub><br/><br/>
+<a href="https://github.com/MouslyCode/rental-car-api">rental-car-api</a> · ★ 0<br/><sub>rental-car-api</sub><br/><br/>
+<a href="https://github.com/MouslyCode/bang-cukur">bang-cukur</a> · ★ 0<br/><sub>Barber Pos App</sub>
+
+</td>
+<td width="28%" valign="top">
+
+### By the numbers
+
+Repositories: <b>48</b><br/>
+Stars: <b>0</b><br/>
+Contributions: <b>226</b><br/>
+Longest streak: <b>11 days</b><br/>
+Followers: <b>9</b>
+
+</td>
+<td width="28%" valign="top">
+
+### Languages
+
+Kotlin · 15%<br/>
+Dart · 15%<br/>
+Shell · 10%<br/>
+JavaScript · 8%<br/>
+C++ · 8%
+
+</td>
+</tr>
+</table>
+
+### Editorial
+
+> Learning backend and DevOps.
+Breaking things, fixing them, repeat.
+
+### Activity forecast
+
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mouslycode"><img src="https://www.gitskins.com/api/section/heatmap?username=mouslycode&theme=github-dark" alt="mouslycode contribution activity" /></a>
+</p>
+
+---
+
+<div align="center"><sub>CLASSIFIEDS · <a href="https://github.com/mouslycode">GitHub</a> · Printed with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=mouslycode">GitSkins</a></sub></div>
