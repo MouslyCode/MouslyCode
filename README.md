@@ -4,7 +4,7 @@
 
 # The Achmad Reza Subkhan Times
 
-<sub><b>PRODUCT-MINDED DEVELOPER</b> · ALL THE CODE THAT'S FIT TO SHIP</sub>
+<sub><b>DevOps Enthusiast</b> · ALL THE CODE THAT'S FIT TO SHIP</sub>
 
 </div>
 
