@@ -53,8 +53,9 @@ C++ · 8%
 
 > Learning backend and DevOps.
 Breaking things, fixing them, repeat.
-
+<div align="center">
 ### Activity forecast
+</div>
 
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mouslycode"><img src="https://www.gitskins.com/api/section/heatmap?username=mouslycode&theme=github-dark" alt="mouslycode contribution activity" /></a>
