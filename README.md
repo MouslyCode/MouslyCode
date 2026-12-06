@@ -9,7 +9,7 @@
 </div>
 
 ---
-
+<div align="center">
 **48** public repositories, **0** stars, **226** contributions in the last year, a longest streak of **11** days and **9** followers.
 
 <table>
@@ -55,7 +55,7 @@ C++ · 8%
 Breaking things, fixing them, repeat.
 
 ### Activity forecast
-
+</div>
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mouslycode"><img src="https://www.gitskins.com/api/section/heatmap?username=mouslycode&theme=github-dark" alt="mouslycode contribution activity" /></a>
 </p>
