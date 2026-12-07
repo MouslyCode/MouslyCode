@@ -43,7 +43,7 @@ Kotlin · 15%<br/>
 Dart · 15%<br/>
 Shell · 10%<br/>
 JavaScript · 8%<br/>
-C++ · 8%
+Golang · 8%
 
 </td>
 </tr>
