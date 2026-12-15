@@ -18,9 +18,9 @@
 
 ### Top stories
 
-<b><a href="https://github.com/MouslyCode/message-broker">message-broker</a></b> · ★ 0<br/><sub>Implementing rabbit mq</sub><br/><br/>
+<b><a href="https://github.com/MouslyCode/Two-Tier-Web-App">Two-Tier-Web-App</a></b> · ★ 0<br/><sub>Automation Pipeline</sub><br/><br/>
 <a href="https://github.com/MouslyCode/mrt-jakarta-api">mrt-jakarta-api</a> · ★ 0<br/><sub>mrt-schedules</sub><br/><br/>
-<a href="https://github.com/MouslyCode/rental-car-api">rental-car-api</a> · ★ 0<br/><sub>rental-car-api</sub><br/><br/>
+<a href="https://github.com/MouslyCode/clearledger">clearledger</a> · ★ 0<br/><sub>fintech app</sub><br/><br/>
 <a href="https://github.com/MouslyCode/bang-cukur">bang-cukur</a> · ★ 0<br/><sub>Barber Pos App</sub>
 
 </td>
