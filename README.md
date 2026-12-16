@@ -2,7 +2,7 @@
 
 <sub>VOL. 2026 · No. 226 · Indonesia · github.com/mouslycode</sub>
 
-# The Achmad Reza Subkhan Times
+#  The Achmad Reza Subkhan Times
 
 <sub><b>DevOps Enthusiast</b> · ALL THE CODE THAT'S FIT TO SHIP</sub>
 
